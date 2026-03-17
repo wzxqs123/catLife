@@ -1,0 +1,21 @@
+{
+    "id": "heaven-skeleton",
+    "name": "heaven-skeleton 骨架图",
+    "version": "0.1.0",
+    "description": "uni-app 骨架屏组件",
+    "keywords": [
+        "skeleton"
+    ],
+    "dcloudext": {
+        "category": [
+            "前端组件",
+            "通用组件"
+        ]
+    },
+    "dependencies": {
+        "@authing/miniapp-uniapp": "^5.1.7",
+        "babel-preset-env": "^1.7.0",
+        "dayjs": "^1.11.8",
+        "js-base64": "^3.7.5"
+    }
+}

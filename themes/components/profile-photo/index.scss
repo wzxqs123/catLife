@@ -1,0 +1,22 @@
+
+.profile{
+	padding-top: 20rpx;
+	.uni-row{
+		display: flex;
+		align-items: center;
+	}
+	.profile-box {
+			display: flex;
+			justify-content: flex-start;
+			align-items: center;
+			&-title {
+			margin-left: 10px;
+			color: #333333;
+			font-family: "华文细黑 Bold", 华文细黑, sans-serif;
+			font-weight: 700;
+			font-style: normal;
+	  }
+	}
+	
+}
+

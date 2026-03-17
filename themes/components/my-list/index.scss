@@ -1,0 +1,10 @@
+.my-list {
+	padding-top: 40rpx;
+   &-cell{
+	 display: flex;
+	 padding: 40rpx 20rpx;
+	 margin: 0 20rpx;
+     justify-content: space-between;
+	 background-color: #ffffff;
+  }
+ }

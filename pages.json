@@ -1,0 +1,239 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "首页",
+        "navigationStyle": "custom",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/universal-search/index",
+      "style": {
+        "navigationBarTitleText": "搜索"
+      }
+    },
+    {
+      "path": "pages/citySearch/index",
+      "style": {
+        "navigationBarTitleText": "选择城市"
+      }
+    },
+    {
+      "path": "pages/selectDate/index",
+      "style": {
+        "navigationBarTitleText": "选择日期"
+      }
+    },
+    {
+      "path": "pages/keyWord/index",
+      "style": {
+        "navigationBarTitleText": "关键词"
+      }
+    },
+    {
+      "path": "pages/hotelQuery/index",
+      "style": {
+        "navigationBarTitleText": "酒店列表",
+        "navigationStyle": "custom",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/hotelDetails/index",
+      "style": {
+        "navigationBarTitleText": "酒店详情",
+        "navigationStyle": "custom",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/hotelPicList/index",
+      "style": {
+        "navigationBarTitleText": "酒店图片"
+      }
+    },
+    {
+      "path": "pages/my-order/index",
+      "style": {
+        "navigationBarTitleText": "订单"
+      }
+    },
+    {
+      "path": "pages/my/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/my-set/index",
+      "style": {
+        "navigationBarTitleText": "设置"
+      }
+    },
+    {
+      "path": "pages/my-set/nickname",
+      "style": {
+        "navigationBarTitleText": "修改昵称"
+      }
+    },
+    {
+      "path": "pages/my-set/phone",
+      "style": {
+        "navigationBarTitleText": "修改手机号"
+      }
+    },
+    {
+      "path": "pages/my-invoice/index",
+      "style": {
+        "navigationBarTitleText": "我的发票"
+      }
+    },
+    {
+      "path": "pages/my-invoice/add-invoice/index",
+      "style": {
+        "navigationBarTitleText": "开票"
+      }
+    },
+    {
+      "path": "pages/my-invoice/invoice-detail/index",
+      "style": {
+        "navigationBarTitleText": "发票信息"
+      }
+    },
+    {
+      "path": "pages/invoiceRules/index",
+      "style": {
+        "navigationBarTitleText": "开票规则"
+      }
+    },
+    {
+      "path": "pages/billRecord/index",
+      "style": {
+        "navigationBarTitleText": "开票记录"
+      }
+    },
+    {
+      "path": "pages/invoiceHeader/index",
+      "style": {
+        "navigationBarTitleText": "发票抬头"
+      }
+    },
+    {
+      "path": "pages/problemFeedback/index",
+      "style": {
+        "navigationBarTitleText": "问题反馈"
+      }
+    },
+    {
+      "path": "pages/commonInfo/index",
+      "style": {
+        "navigationBarTitleText": "常用信息"
+      }
+    },
+    {
+      "path": "pages/commonInfo/pedestrian/addPedestrian/index",
+      "style": {
+        "navigationBarTitleText": "添加出行人"
+      }
+    },
+    {
+      "path": "pages/commonInfo/pedestrian/nation/index",
+      "style": {
+        "navigationBarTitleText": "选择国家"
+      }
+    },
+    {
+      "path": "pages/commonInfo/pedestrian/editPedestrian/index",
+      "style": {
+        "navigationBarTitleText": "编辑出行人"
+      }
+    },
+    {
+      "path": "pages/commonInfo/invoiceTitle/addInvoiceTitle/index",
+      "style": {
+        "navigationBarTitleText": "新增发票抬头"
+      }
+    },
+    {
+      "path": "pages/commonInfo/invoiceTitle/editInvoiceTitle/index",
+      "style": {
+        "navigationBarTitleText": "编辑发票抬头"
+      }
+    },
+    {
+      "path": "pages/commonInfo/mailAddress/addMailAddress/index",
+      "style": {
+        "navigationBarTitleText": "新增邮寄地址"
+      }
+    },
+    {
+      "path": "pages/commonInfo/mailAddress/editMailAddress/index",
+      "style": {
+        "navigationBarTitleText": "编辑邮寄地址"
+      }
+    },
+    {
+      "path": "pages/commonInfo/mail/addMail/index",
+      "style": {
+        "navigationBarTitleText": "新增电子邮箱"
+      }
+    },
+    {
+      "path": "pages/commonInfo/mail/editMail/index",
+      "style": {
+        "navigationBarTitleText": "编辑电子邮箱"
+      }
+    },
+    {
+      "path": "pages/scenic-query/index",
+      "style": {
+        "navigationBarTitleText": "景点列表",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/scenic-details/index",
+      "style": {
+        "navigationBarTitleText": "景点详情",
+        "enablePullDownRefresh": true
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#000",
+    "selectedColor": "#3fc786",
+    "backgroundColor": "#fff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/tab-bar/home.png",
+        "selectedIconPath": "static/tab-bar/home-selected.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/my-order/index",
+        "iconPath": "static/tab-bar/order.png",
+        "selectedIconPath": "static/tab-bar/order-selected.png",
+        "text": "订单"
+      },
+      {
+        "pagePath": "pages/my/index",
+        "iconPath": "static/tab-bar/user.png",
+        "selectedIconPath": "static/tab-bar/user-selected.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "嗨猫生活",
+    "navigationBarBackgroundColor": "#fff",
+    "backgroundColor": "#F8F8F8",
+    "app-plus": {
+      "background": "#efeff4"
+    }
+  }
+}
